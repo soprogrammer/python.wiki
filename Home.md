@@ -41,6 +41,10 @@ A for loop over an empty list never runs the body:
 
 Although a list can contain another list, the nested list still counts as a single element. The
 length of this list is four:
-['spam', 1, ['Brie', 'Roquefort', 'Pol le Veq'], [1, 2, 3]]
+`['spam', 1, ['Brie', 'Roquefort', 'Pol le Veq'], [1, 2, 3]]`
 
-
+A slice operator on the left side of an assignment can update multiple elements:
+>>> t = ['a', 'b', 'c', 'd', 'e', 'f']
+>>> t[1:3] = ['x', 'y']
+>>> t
+['a', 'x', 'y', 'd', 'e', 'f']
